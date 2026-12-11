@@ -41,6 +41,7 @@
 - [PyBullet](https://pybullet.org/wordpress/) - An open-source Python module for physics simulations in RL.
 - [PettingZoo](https://www.pettingzoo.ml/) - A library of multi-agent reinforcement learning environments.
 - [CARLA Simulator](https://carla.org/) - An open-source simulator for autonomous driving research using RL.
+- [Tunnel-Taught](https://github.com/zuhalsicim/tunnel-taught) - An open-source lattice Boltzmann wind tunnel environment for physics-verified RL (GRPO) and aerodynamic shape optimization, with a playable WebGPU demo.
 
 ## Core Algorithms
 
