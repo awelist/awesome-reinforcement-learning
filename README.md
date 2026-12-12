@@ -41,6 +41,7 @@
 - [PyBullet](https://pybullet.org/wordpress/) - An open-source Python module for physics simulations in RL.
 - [PettingZoo](https://www.pettingzoo.ml/) - A library of multi-agent reinforcement learning environments.
 - [CARLA Simulator](https://carla.org/) - An open-source simulator for autonomous driving research using RL.
+- [Modo](https://github.com/CLICKPCLICK/modo-sim) - Open-source MuJoCo simulator with Gymnasium Push-T and Push-L tasks and a benchmark that checks whether learned world models rank policies like physics.
 
 ## Core Algorithms
 
