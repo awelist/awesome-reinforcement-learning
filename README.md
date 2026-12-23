@@ -42,6 +42,7 @@
 - [PettingZoo](https://www.pettingzoo.ml/) - A library of multi-agent reinforcement learning environments.
 - [CARLA Simulator](https://carla.org/) - An open-source simulator for autonomous driving research using RL.
 - [Tunnel-Taught](https://github.com/zuhalsicim/tunnel-taught) - An open-source lattice Boltzmann wind tunnel environment for physics-based RL and aerodynamic shape optimization.
+- [Handel](https://github.com/zorzalabs/handel) - A four-player property-trading board game environment where a self-play PPO agent, heuristic bots and LLM agents negotiate trades.
 
 ## Core Algorithms
 
