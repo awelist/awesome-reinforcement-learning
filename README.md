@@ -42,6 +42,7 @@
 - [PettingZoo](https://www.pettingzoo.ml/) - A library of multi-agent reinforcement learning environments.
 - [CARLA Simulator](https://carla.org/) - An open-source simulator for autonomous driving research using RL.
 - [Tunnel-Taught](https://github.com/zuhalsicim/tunnel-taught) - An open-source lattice Boltzmann wind tunnel environment for physics-based RL and aerodynamic shape optimization.
+- [WareMax](https://github.com/darg-labs/waremax) - A deterministic warehouse simulator with Gymnasium environments for robot-dispatching RL, with action masks and heuristic, rollout and PPO baselines over 30 seeds.
 
 ## Core Algorithms
 
